@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<territorio
+        xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+        xsi:noNamespaceSchemaLocation='territorioNew.xsd'>
+    <nombre>Sarri</nombre>
+    <propietario>1</propietario>
+    <ejercitos>1</ejercitos>
+    <vecinos>
+        <vecino>Txan</vecino>
+        <vecino>Soto</vecino>
+    </vecinos>
+</territorio>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<mapa
+        xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+        xsi:noNamespaceSchemaLocation='mapaNew.xsd'>
+    <territorio>
+        <nombre>Mila</nombre>
+        <propietario>1</propietario>
+        <ejercitos>5</ejercitos>
+        <vecinos>
+            <vecino>Txan</vecino>
+            <vecino>Soto</vecino>
+        </vecinos>
+    </territorio>
+    <territorio>
+        <nombre>Txan</nombre>
+        <propietario>2</propietario>
+        <ejercitos>4</ejercitos>
+        <vecinos>
+            <vecino>Mila</vecino>
+            <vecino>Sarri</vecino>
+        </vecinos>
+    </territorio>
+    <territorio>
+        <nombre>Soto</nombre>
+        <propietario>1</propietario>
+        <ejercitos>2</ejercitos>
+        <vecinos>
+            <vecino>Mila</vecino>
+            <vecino>Sarri</vecino>
+        </vecinos>
+    </territorio>
+    <territorio>
+        <nombre>Sarri</nombre>
+        <propietario>2</propietario>
+        <ejercitos>3</ejercitos>
+        <vecinos>
+            <vecino>Txan</vecino>
+            <vecino>Soto</vecino>
+        </vecinos>
+    </territorio>
+</mapa>

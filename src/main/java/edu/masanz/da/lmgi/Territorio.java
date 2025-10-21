@@ -72,7 +72,11 @@ public class Territorio {
      */
     public Territorio getVecino(int n) {
         // TODO 11: getVecino(n)
-        return vecino1;
+        return switch (n) {
+            case 1 -> vecino1;
+            case 2 -> vecino2;
+            default -> null;
+        };
     }
 
     /**
@@ -84,6 +88,10 @@ public class Territorio {
      */
     public void setVecino(int n, Territorio vecino) {
         // TODO 12: setVecino(n, vecino)
+        switch (n) {
+            case 1 -> this.vecino1 = vecino;
+            case 2 -> this.vecino2 = vecino;
+        }
     }
 
     /**
@@ -122,7 +130,10 @@ public class Territorio {
         // Si sólo tiene un vecino, tendrá un elemento <vecino> con el nombre del territorio
         // Si tiene dos vecinos, tendrá dos elementos <vecino> con los nombres de los territorios
         // Se puede ver código xml de ejemplo en: /doc/res/partidaNew1.xml
-
+        s += "<vecinos>\n";
+        if (vecino1 != null) s += "<vecino>" + vecino1.nombre + "</vecino>\n";
+        if (vecino2 != null) s += "<vecino>" + vecino2.nombre + "</vecino>\n";
+        s += "</vecinos>\n";
 
         s += "</territorio>\n";
         return s;

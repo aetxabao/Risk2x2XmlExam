@@ -84,7 +84,16 @@ public class Jugadas {
         // exceptuando el 9 y 10 que no existen, en este caso contador valdría 8
         // el XML tendrá 3 elementos noAtaca y 5 elementos ataque. Puedes ver el ejemplo de partidaNew1 en /doc/res/
         // Si el contador llega a 10, la suma de elementos ataque y noAtaca debe ser 10
-
+        if (ataque1 != null) { s += ataque1.toXml(); } else if (contador >= 1) { s += noAtacaXml(); }
+        if (ataque2 != null) { s += ataque2.toXml(); } else if (contador >= 2) { s += noAtacaXml(); }
+        if (ataque3 != null) { s += ataque3.toXml(); } else if (contador >= 3) { s += noAtacaXml(); }
+        if (ataque4 != null) { s += ataque4.toXml(); } else if (contador >= 4) { s += noAtacaXml(); }
+        if (ataque5 != null) { s += ataque5.toXml(); } else if (contador >= 5) { s += noAtacaXml(); }
+        if (ataque6 != null) { s += ataque6.toXml(); } else if (contador >= 6) { s += noAtacaXml(); }
+        if (ataque7 != null) { s += ataque7.toXml(); } else if (contador >= 7) { s += noAtacaXml(); }
+        if (ataque8 != null) { s += ataque8.toXml(); } else if (contador >= 8) { s += noAtacaXml(); }
+        if (ataque9 != null) { s += ataque9.toXml(); } else if (contador >= 9) { s += noAtacaXml(); }
+        if (ataque10 != null) { s += ataque10.toXml(); } else if (contador >= 10) { s += noAtacaXml(); }
         s += "</jugadas>\n";
         return s;
     }

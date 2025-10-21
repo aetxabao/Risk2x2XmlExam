@@ -74,7 +74,11 @@ public class Partida {
      */
     public boolean puedeAtacar(String nombreTerritorioAtacante, String nombreTerritorioDefensor) {
         // TODO 41: puedeAtacar
-        return true;
+        Territorio territorioAtacante = mapa.getTerritorio(nombreTerritorioAtacante);
+        if (territorioAtacante == null) { return false; }
+        if (territorioAtacante.getVecino(1).getNombre().equalsIgnoreCase(nombreTerritorioDefensor)) { return true; }
+        if (territorioAtacante.getVecino(2).getNombre().equalsIgnoreCase(nombreTerritorioDefensor)) { return true; }
+        return false;
     }
 
     /**
@@ -83,6 +87,7 @@ public class Partida {
      */
     public void noAtaca() {
         // TODO 42: noAtaca
+        jugadas.addAtaque(null);
     }
 
     /**

@@ -89,7 +89,12 @@ public class Mapa {
      */
     public int getEjercitos(int idJugador) {
         // TODO 21: getEjercitos
-        return 0;
+        int n = 0;
+        if (t1.getPropietario() == idJugador) { n += t1.getEjercitos(); }
+        if (t2.getPropietario() == idJugador) { n += t2.getEjercitos(); }
+        if (t3.getPropietario() == idJugador) { n += t3.getEjercitos(); }
+        if (t4.getPropietario() == idJugador) { n += t4.getEjercitos(); }
+        return n;
     }
 
     /**
@@ -102,6 +107,14 @@ public class Mapa {
      */
     public void setVecinos() {
         // TODO 22: setVecinos
+        t1.setVecino(1, t2);
+        t1.setVecino(2, t3);
+        t2.setVecino(1, t1);
+        t2.setVecino(2, t4);
+        t3.setVecino(1, t1);
+        t3.setVecino(2, t4);
+        t4.setVecino(1, t2);
+        t4.setVecino(2, t3);
     }
 
     /**
