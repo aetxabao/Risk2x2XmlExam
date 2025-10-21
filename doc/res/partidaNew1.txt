@@ -1,0 +1,134 @@
+
+#################################
+#       NEW_Risk_2x2_xml        #
+#################################
+
+Nombre del jugador 1: Javi
+Nombre del jugador 2: Aitor
+
+Cuando se te pida un barrio escribe su nombre, ej:
+Buztintxuri, Arrosadia, Txantrea, Iturrama, ...
+
+Se deben distribuir hasta 7 ejercitos en 2 barrios
+
+Javi, elige barrio: Mila
+Ejércitos en Mila: 5
+Aitor, elige barrio: Txan
+Ejércitos en Txan: 4
+Javi, elige barrio: Soto
+Ejércitos en Soto: 2
+Aitor, elige barrio: Sarri
+Ejércitos en Sarri: 3
+
+⎡―――――――――――――――――――――――――――――――⎤
+⎢     Mila      ⎢     Txan      ⎢
+⎢     Javi      ⎢     Aitor     ⎢
+⎢       5       ⎢       4       ⎢
+⎢―――――――――――――――――――――――――――――――⎢
+⎢     Soto      ⎢     Sarri     ⎢
+⎢     Javi      ⎢     Aitor     ⎢
+⎢       2       ⎢       3       ⎢
+⎣―――――――――――――――――――――――――――――――⎦
+
+Javi, elige barrio atacante: Mila
+Javi, elige barrio que atacar: Sarri
+
+No se puede, pasa turno.
+
+Aitor, elige barrio atacante: Burlada
+Aitor, elige barrio que atacar: Soto
+
+No se puede, pasa turno.
+
+Javi, elige barrio atacante: Soto
+Javi, elige barrio que atacar: Sarri
+[4] [4]
+[3] [3]
+
+⎡―――――――――――――――――――――――――――――――⎤
+⎢     Mila      ⎢     Txan      ⎢
+⎢     Javi      ⎢     Aitor     ⎢
+⎢       5       ⎢       4       ⎢
+⎢―――――――――――――――――――――――――――――――⎢
+⎢     Soto      ⎢     Sarri     ⎢
+⎢     Javi      ⎢     Aitor     ⎢
+⎢       2       ⎢       1       ⎢
+⎣―――――――――――――――――――――――――――――――⎦
+
+Aitor, elige barrio atacante: Sarri
+Aitor, elige barrio que atacar: Mila
+
+No se puede, pasa turno.
+
+Javi, elige barrio atacante: Mila
+Javi, elige barrio que atacar: Txan
+[6] [4] [3]
+[5] [5]
+
+⎡―――――――――――――――――――――――――――――――⎤
+⎢     Mila      ⎢     Txan      ⎢
+⎢     Javi      ⎢     Aitor     ⎢
+⎢       4       ⎢       3       ⎢
+⎢―――――――――――――――――――――――――――――――⎢
+⎢     Soto      ⎢     Sarri     ⎢
+⎢     Javi      ⎢     Aitor     ⎢
+⎢       2       ⎢       1       ⎢
+⎣―――――――――――――――――――――――――――――――⎦
+
+Aitor, elige barrio atacante: Sarri
+Aitor, elige barrio que atacar: Soto
+[1]
+[6] [2]
+
+⎡―――――――――――――――――――――――――――――――⎤
+⎢     Mila      ⎢     Txan      ⎢
+⎢     Javi      ⎢     Aitor     ⎢
+⎢       4       ⎢       3       ⎢
+⎢―――――――――――――――――――――――――――――――⎢
+⎢     Soto      ⎢     Sarri     ⎢
+⎢     Javi      ⎢     Javi      ⎢
+⎢       2       ⎢       1       ⎢
+⎣―――――――――――――――――――――――――――――――⎦
+
+Javi, elige barrio atacante: Mila
+Javi, elige barrio que atacar: Txan
+[3] [3] [2]
+[5] [1]
+
+⎡―――――――――――――――――――――――――――――――⎤
+⎢     Mila      ⎢     Txan      ⎢
+⎢     Javi      ⎢     Aitor     ⎢
+⎢       3       ⎢       2       ⎢
+⎢―――――――――――――――――――――――――――――――⎢
+⎢     Soto      ⎢     Sarri     ⎢
+⎢     Javi      ⎢     Javi      ⎢
+⎢       2       ⎢       1       ⎢
+⎣―――――――――――――――――――――――――――――――⎦
+
+Aitor, elige barrio atacante: Txan
+Aitor, elige barrio que atacar: Mila
+[3] [2]
+[4] [3]
+
+⎡―――――――――――――――――――――――――――――――⎤
+⎢     Mila      ⎢     Txan      ⎢
+⎢     Javi      ⎢     Javi      ⎢
+⎢       3       ⎢       1       ⎢
+⎢―――――――――――――――――――――――――――――――⎢
+⎢     Soto      ⎢     Sarri     ⎢
+⎢     Javi      ⎢     Javi      ⎢
+⎢       2       ⎢       1       ⎢
+⎣―――――――――――――――――――――――――――――――⎦
+
+
+El juego ha terminado
+
+Se han jugado 8 jugadas
+
+Javi tiene 4 territorios.
+Aitor tiene 0 territorios.
+
+
+#################################
+#             PEACE             #
+#################################
